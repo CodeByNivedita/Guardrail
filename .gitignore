@@ -1,0 +1,37 @@
+# --- Secrets / env files ---
+.env
+.env.*
+!.env.example
+*.pem
+
+# --- Python (backend) ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+venv2/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Logs / audit files ---
+logs/
+*.log
+audit.log
+
+# --- Node / Vite (frontend) ---
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# --- Docker ---
+*.pid
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

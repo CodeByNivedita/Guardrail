@@ -1,0 +1,86 @@
+:root {
+  /* Surfaces */
+  --bg: #0b0f14;
+  --panel: #10161d;
+  --panel-alt: #141b23;
+  --border: #202a35;
+  --border-soft: #182029;
+
+  /* Text */
+  --text: #e7edf3;
+  --text-dim: #8fa0b0;
+  --text-faint: #526174;
+
+  /* Signal colors — these ARE the accent system, each tied to a real gateway state */
+  --safe: #34d399;
+  --safe-dim: #1c4a3c;
+  --warn: #f5a524;
+  --warn-dim: #4d3a17;
+  --block: #fb5b5b;
+  --block-dim: #4a1f1f;
+  --accent: #4c8dff;
+  --accent-dim: #1c2c4a;
+
+  /* Type */
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  --font-sans: "Inter", -apple-system, sans-serif;
+
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  background-image:
+    radial-gradient(circle at 15% 0%, rgba(76, 141, 255, 0.06), transparent 45%),
+    radial-gradient(circle at 85% 10%, rgba(52, 211, 153, 0.05), transparent 40%);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--accent-dim);
+  color: var(--text);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+button {
+  font-family: inherit;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

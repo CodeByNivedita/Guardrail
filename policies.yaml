@@ -1,0 +1,16 @@
+input:
+  pii:
+    action: redact
+
+  jailbreak:
+    action: block
+
+  credentials:
+    action: block
+
+output:
+  secrets:
+    action: block
+
+  credentials:
+    action: block
